@@ -172,21 +172,19 @@ body::before {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 1.4rem 0;
+  padding: 1.15rem 0;
 }
 .logo {
   display: block;
   width: 154px;
-  height: 72px;
-  overflow: hidden;
+  height: 80px;
   flex: 0 0 auto;
 }
 .logo img {
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  object-position: center 55%;
+  object-fit: contain;
 }
 .main-nav {
   display: flex;
@@ -205,15 +203,15 @@ body::before {
 .nav-cta {
   padding: 0.6rem 1.3rem;
   border-radius: 999px;
-  border: 1px solid var(--border-accent);
-  background: var(--accent-dim);
-  color: var(--accent) !important;
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: #fff !important;
   font-weight: 700 !important;
   transition: background 0.2s ease, box-shadow 0.2s ease !important;
 }
 .nav-cta:hover {
-  background: rgba(209,0,0,0.22) !important;
-  box-shadow: var(--glow-sm);
+  background: #b00000 !important;
+  box-shadow: 0 0 24px rgba(209,0,0,0.55);
 }
 
 /* ── HERO ── */
@@ -300,12 +298,12 @@ body::before {
   padding: 0.45rem 1.1rem;
   border-radius: 999px;
   border: 1px solid var(--border-accent);
-  background: rgba(209,0,0,0.07);
+  background: rgba(12,0,0,0.72);
   font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: var(--accent);
+  color: #ff6b6b;
 }
 .hero-eyebrow::before {
   content: "";
@@ -363,37 +361,6 @@ body::before {
 @keyframes fade-up {
   from { opacity: 0; transform: translateY(20px); }
   to   { opacity: 1; transform: translateY(0); }
-}
-
-.scroll-cue {
-  position: absolute;
-  bottom: 2.5rem;
-  left: 50%;
-  transform: translateX(-50%);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.55rem;
-  z-index: 4;
-  opacity: 0;
-  animation: fade-up 0.8s 1.3s ease forwards;
-}
-.scroll-cue-label {
-  font-size: 0.65rem;
-  font-weight: 700;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  color: var(--muted);
-}
-.scroll-cue-line {
-  width: 1px;
-  height: 48px;
-  background: linear-gradient(180deg, var(--accent), transparent);
-  animation: line-pulse 2s ease-in-out infinite;
-}
-@keyframes line-pulse {
-  0%,100% { opacity: 1; transform: scaleY(1); transform-origin: top; }
-  50%      { opacity: 0.4; }
 }
 
 /* ── FEATURE STRIP (below hero) ── */
@@ -1138,15 +1105,13 @@ body::before {
 .footer-logo {
   display: block;
   width: 120px;
-  height: 58px;
-  overflow: hidden;
+  height: 63px;
 }
 .footer-logo img {
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  object-position: center 55%;
+  object-fit: contain;
   opacity: 0.7;
 }
 .footer-copy {
@@ -1474,7 +1439,7 @@ body::before {
 @media (max-width: 768px) {
   .container { width: min(100% - 1.5rem, var(--container)); }
   .header-inner { padding: 1.1rem 0; }
-  .logo { width: 126px; height: 60px; }
+  .logo { width: 126px; height: 66px; }
   .main-nav { gap: 1.2rem; }
   .hero-headline { font-size: clamp(2.6rem, 10vw, 4rem); }
   .section { padding: 4.5rem 0; }
@@ -1504,7 +1469,7 @@ body::before {
     align-items: flex-start;
     background: rgba(0,0,0,0.32);
   }
-  .hero .container { padding-top: clamp(5.5rem, 11vh, 8rem); }
+  .hero .container { padding-top: clamp(8.25rem, 16vh, 10.5rem); }
   .hero-headline {
     font-size: clamp(2.4rem, 3.9vw, 4.2rem);
     max-width: none;
