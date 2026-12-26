@@ -933,11 +933,17 @@ body::before {
 #platforms { background: rgba(0,0,0,0.62); }
 .logo-wall {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 2.4rem 1.6rem;
   margin-top: 3rem;
 }
 .logo-tile { display: block; min-width: 0; }
+@media (min-width: 1101px) {
+  .logo-wall { grid-template-columns: repeat(6, 1fr); }
+  .logo-tile { grid-column: span 2; }
+  /* center a last row of two */
+  .logo-tile:nth-last-child(2):nth-child(3n+1) { grid-column: 2 / span 2; }
+}
 .logo-tile img {
   width: 100%;
   height: auto;
@@ -1476,7 +1482,6 @@ a.logo-tile:focus-visible { outline: none; }
   .package-grid { grid-template-columns: repeat(2, 1fr); }
   .package-grid-3 { grid-template-columns: repeat(2, 1fr); }
   .app-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .logo-wall { grid-template-columns: repeat(2, 1fr); }
   .platform-grid-dual { grid-template-columns: 1fr; }
   .contact-layout { grid-template-columns: 1fr; gap: 2rem; }
   .feature-strip-grid { grid-template-columns: 1fr; gap: 1.5rem; }
