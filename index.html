@@ -32,7 +32,9 @@
   <header class="site-header" id="site-header">
     <div class="container header-inner">
       <a href="index.html" class="logo" aria-label="Fatanett home"><img src="/assets/fatanett_logo_transparent.png" alt="Fatanett" /></a>
-      <nav class="main-nav" aria-label="Primary">
+      <a href="#contact" class="nav-cta nav-cta-bar">Get a Quote</a>
+      <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="main-nav"><span></span></button>
+      <nav class="main-nav" id="main-nav" aria-label="Primary">
         <a href="#services">Services</a>
         <a href="#packages">Packages</a>
         <a href="#platforms">Platforms</a>
@@ -339,12 +341,11 @@
             <span class="logo-name">Telecom Store</span>
             <span class="logo-desc">Telecom supply storefront</span>
           </a>
-          <!-- TODO: make this a link once the Shoelace address is confirmed (shoelace.netlify.app is a different site) -->
-          <div class="logo-tile" data-animate data-delay="1">
+          <a class="logo-tile" href="https://shoelace.pro" target="_blank" rel="noopener noreferrer" data-animate data-delay="1">
             <img src="/assets/logos/shoelace.webp" alt="" width="960" height="540" loading="lazy" />
             <span class="logo-name">Shoelace</span>
             <span class="logo-desc">Turns artwork into EPS files for embroidery</span>
-          </div>
+          </a>
           <a class="logo-tile" href="https://exitmap.app" target="_blank" rel="noopener noreferrer" data-animate data-delay="2">
             <img src="/assets/logos/exitmap.webp" alt="" width="960" height="540" loading="lazy" />
             <span class="logo-name">ExitMap</span>
@@ -718,5 +719,6 @@
   })();
   </script>
 
+  <script src="/nav.js"></script>
 </body>
 </html>
