@@ -2,15 +2,38 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>Fatanett, LLC | Websites, Apps &amp; Digital Experiences</title>
+  <title>Fatanett, LLC | Telecommunications &amp; Technology Solutions</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Fatanett builds custom websites, apps, interactive demos, and digital systems that help ideas become something people can see, use, and remember." />
+  <meta name="description" content="Fatanett provides new and used telecom equipment, network project management, contractor coordination, web design, application development, and operational software." />
   <link rel="icon" type="image/png" href="/favicon.png" />
   <link rel="apple-touch-icon" href="/favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
+  <style>
+    /* Homepage brand lockup: glossy red chrome, with a readable text fallback. */
+    .site-header .header-inner { padding-block: .55rem; }
+    .site-header .logo.logo-brand { display: flex; flex-direction: column; align-items: center; height: auto; gap: .12rem; }
+    .logo-brand img { height: 70px; }
+    .brand-tagline { display: block; text-align: center; font-family: var(--font); font-size: .75rem; font-weight: 800; font-style: italic; line-height: 1.1; letter-spacing: .01em; color: #ff7474; filter: drop-shadow(0 1px 1px #200000) drop-shadow(0 0 3px rgba(255,42,42,.35)); }
+    .brand-tagline span { display: block; }
+    @supports ((-webkit-background-clip: text) or (background-clip: text)) {
+      .brand-tagline span { background: linear-gradient(180deg,#fff2f1 0%,#ff9e97 22%,#ff4d4d 43%,#9d0808 47%,#ff3333 62%,#ff9a90 82%,#e82626 100%); -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-stroke: .15px #ff5555; }
+    }
+    @media (max-width: 768px) {
+      .logo-brand img { height: 58px; }
+      .brand-tagline { font-size: .66rem; }
+    }
+    @media (max-width: 360px) {
+      .site-header .logo.logo-brand { width: 116px; }
+      .logo-brand img { height: 54px; }
+      .brand-tagline { font-size: .61rem; }
+      .site-header .nav-cta-bar { padding-inline: .7rem; }
+      .site-header .nav-toggle { width: 40px; flex-shrink: 0; margin-left: .45rem; }
+    }
+    @media (forced-colors: active) { .brand-tagline span { background: none; color: LinkText; -webkit-text-stroke: 0; } }
+  </style>
 </head>
 <body class="video-bg-page">
 
@@ -31,7 +54,7 @@
   <!-- ── NAVIGATION ── -->
   <header class="site-header" id="site-header">
     <div class="container header-inner">
-      <a href="index.html" class="logo" aria-label="Fatanett home"><img src="/assets/fatanett_logo_transparent.png" alt="Fatanett" /></a>
+      <a href="index.html" class="logo logo-brand" aria-label="Fatanett home — Telecommunications &amp; Technology Solutions"><img src="/assets/fatanett_logo_transparent.png" alt="Fatanett" /><span class="brand-tagline"><span>Telecommunications</span> <span>&amp; Technology Solutions</span></span></a>
       <a href="#contact" class="nav-cta nav-cta-bar">Get a Quote</a>
       <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="main-nav"><span></span></button>
       <nav class="main-nav" id="main-nav" aria-label="Primary">
@@ -53,13 +76,12 @@
       <canvas id="hero-canvas" aria-hidden="true"></canvas>
 
       <div class="container">
-        <p class="hero-eyebrow">Custom websites, apps &amp; operational software</p>
+        <p class="hero-eyebrow">Telecommunications equipment, infrastructure &amp; software</p>
         <h1 class="hero-headline animate-words">
-          Building digital ideas into real experiences.
+          Telecom expertise meets technology that delivers.
         </h1>
         <p class="hero-sub">
-          Fatanett creates custom websites, apps, interactive demos, and digital systems that help
-          ideas become something people can see, use, and remember.
+          Fatanett sells new and used telecommunications equipment, manages network infrastructure projects and coordinates field crews, splicing and invoicing. We also design websites, develop custom apps, and build software that keeps businesses moving.
         </p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#contact">Start a Project</a>
@@ -74,10 +96,11 @@
         <div class="feature-item">
           <span class="panel-label">What companies hire us for</span>
           <ul>
-            <li>Custom website design with conversion-focused structure</li>
-            <li>Business web apps and internal workflow systems</li>
-            <li>Hiring and careers platforms that streamline applicants</li>
-            <li>Telecom and field verification tools with proof-of-work flows</li>
+            <li>New and used telecommunications equipment sales and resale</li>
+            <li>End-to-end telecom infrastructure project management</li>
+            <li>Contractor selection, crew coordination, fiber splicing coordination and invoicing</li>
+            <li>Custom website design, application development and operational software</li>
+            <li>Telecom field verification and proof-of-work tools</li>
           </ul>
         </div>
         <div class="feature-item">
@@ -120,8 +143,8 @@
       <div class="container">
         <div data-animate>
           <p class="eyebrow">Services</p>
-          <h2 class="section-title">What Fatanett builds</h2>
-          <p class="section-lead">From lead-generation websites to field workflow tools — everything is designed to solve a real business problem, not just fill a screen.</p>
+          <h2 class="section-title">What Fatanett does</h2>
+          <p class="section-lead">From equipment sourcing and telecom project delivery to custom websites, apps and workflow systems, we help companies get the work done in the field and online.</p>
         </div>
 
         <div class="service-list">
@@ -144,8 +167,8 @@
           <a href="#platforms" class="service-row" data-animate data-delay="3">
             <span class="service-num">03</span>
             <div class="service-info">
-              <h3>Custom App Design</h3>
-              <p>Purpose-built interfaces and web apps for teams that need more than an off-the-shelf tool can offer.</p>
+              <h3>Custom App Design &amp; Development</h3>
+              <p>Purpose-built mobile and web applications, from interface design through development, for teams that need more than an off-the-shelf tool can offer.</p>
             </div>
             <span class="service-arrow">→</span>
           </a>
@@ -170,6 +193,22 @@
             <div class="service-info">
               <h3>Branding / Product Launch Support</h3>
               <p>Launch-focused design support, messaging cleanup, and product presentation for new offers and digital rollouts.</p>
+            </div>
+            <span class="service-arrow">→</span>
+          </a>
+          <a href="#contact" class="service-row" data-animate data-delay="1">
+            <span class="service-num">07</span>
+            <div class="service-info">
+              <h3>Telecommunications Equipment Sales</h3>
+              <p>Retail sales of new telecom equipment, sourcing and resale of used equipment, and supply support for network and field operations.</p>
+            </div>
+            <span class="service-arrow">→</span>
+          </a>
+          <a href="#contact" class="service-row" data-animate data-delay="2">
+            <span class="service-num">08</span>
+            <div class="service-info">
+              <h3>Telecom Infrastructure &amp; Project Management</h3>
+              <p>Project planning, organization and oversight; hiring and coordinating contracting crews, including fiber splicing, tracking job progress, and managing project invoicing.</p>
             </div>
             <span class="service-arrow">→</span>
           </a>
@@ -481,11 +520,11 @@
       <div class="container contact-layout">
         <div class="contact-copy" data-animate>
           <p class="eyebrow">Start the conversation</p>
-          <h2 class="section-title">Tell us what you need built.</h2>
-          <p class="section-lead">Need a website, careers portal, business app, or full operational platform? Let's talk scope, timeline, and what would actually move the needle for your team.</p>
+          <h2 class="section-title">Tell us what you need.</h2>
+          <p class="section-lead">Need telecom equipment, infrastructure project management, a website, business app, or operational platform? Let's talk scope, timeline, and what would actually move the needle for your team.</p>
           <div class="contact-details">
             <p><strong>Email:</strong> <a href="mailto:support@fatanett.com">support@fatanett.com</a></p>
-            <p><strong>Project types:</strong> Websites · Hiring platforms · Workflow systems · Telecom field tools</p>
+            <p><strong>Project types:</strong> Telecom equipment · Infrastructure project management · Websites · Apps · Workflow systems · Telecom field tools</p>
           </div>
           <div class="contact-actions">
             <a class="btn btn-primary" href="mailto:support@fatanett.com?subject=Project%20Quote%20Request">Request a Quote</a>
@@ -507,11 +546,13 @@
               <option>Custom Business App</option>
               <option>Workflow / Operations System</option>
               <option>Telecom / Field Tool</option>
+              <option>Telecommunications Equipment</option>
+              <option>Infrastructure Project Management</option>
               <option>Not Sure Yet</option>
             </select>
           </label>
           <label>Project details
-            <textarea name="message" rows="4" placeholder="Tell us what you need built, what your team does, and what problem you want to solve." required></textarea>
+            <textarea name="message" rows="4" placeholder="Tell us what equipment or services you need, what your team does, and what problem you want to solve." required></textarea>
           </label>
           <button class="btn btn-primary btn-block" type="submit">Send Inquiry</button>
         </form>
@@ -578,7 +619,7 @@
     /* ── Word animation stagger ── */
     document.querySelectorAll('.animate-words').forEach(function(el) {
       el.innerHTML = el.textContent.trim().split(/\s+/).map(function(w, i) {
-        var cls = (i === 5) ? 'word accent-word' : 'word'; /* "experiences." gets accent */
+        var cls = (i === 5) ? 'word accent-word' : 'word'; /* Final hero word gets accent */
         return '<span class="' + cls + '" style="animation-delay:' + (i * 0.075 + 0.1) + 's">' + w + '</span>';
       }).join(' ');
     });
