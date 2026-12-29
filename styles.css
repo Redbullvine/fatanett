@@ -948,7 +948,9 @@ body::before {
   width: 100%;
   height: auto;
   border-radius: var(--radius);
-  box-shadow: 0 10px 34px rgba(0,0,0,0.5);
+  box-shadow: 0 10px 34px rgba(0,0,0,0.5), 0 0 0 1px rgba(255,255,255,0.12);
+  /* A restrained chrome polish; preserve the original logo artwork and colors. */
+  filter: brightness(1.07) contrast(1.06) saturate(1.05);
   transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 a.logo-tile:hover img,
