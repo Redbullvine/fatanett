@@ -16,10 +16,10 @@
     .site-header .header-inner { padding-block: .55rem; }
     .site-header .logo.logo-brand { display: flex; flex-direction: column; align-items: center; height: auto; gap: .12rem; }
     .logo-brand img { height: 70px; }
-    .brand-tagline { display: block; text-align: center; font-family: var(--font); font-size: .75rem; font-weight: 800; font-style: italic; line-height: 1.1; letter-spacing: .01em; color: #ff7474; filter: drop-shadow(0 1px 1px #200000) drop-shadow(0 0 3px rgba(255,42,42,.35)); }
+    .brand-tagline { display: block; text-align: center; font-family: var(--font); font-size: .75rem; font-weight: 800; font-style: italic; line-height: 1.1; letter-spacing: .01em; color: #ff7474; filter: drop-shadow(0 .5px 0 #ffe2dc) drop-shadow(0 1px 0 #690008) drop-shadow(0 1px 0 #300004) drop-shadow(0 1.5px 1.5px #000) drop-shadow(0 0 2px rgba(255,42,42,.32)); }
     .brand-tagline span { display: block; }
     @supports ((-webkit-background-clip: text) or (background-clip: text)) {
-      .brand-tagline span { background: linear-gradient(180deg,#fff2f1 0%,#ff9e97 22%,#ff4d4d 43%,#9d0808 47%,#ff3333 62%,#ff9a90 82%,#e82626 100%); -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-stroke: .15px #ff5555; }
+      .brand-tagline span { background: linear-gradient(180deg,#fffafa 0%,#ffd7ce 12%,#ff665d 29%,#d60b1f 44%,#7a010c 49%,#ff283d 60%,#ff9a92 78%,#c50720 100%); -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-stroke: .15px #ff5555; }
     }
     @media (max-width: 768px) {
       .logo-brand img { height: 58px; }
@@ -32,7 +32,7 @@
       .site-header .nav-cta-bar { padding-inline: .7rem; }
       .site-header .nav-toggle { width: 40px; flex-shrink: 0; margin-left: .45rem; }
     }
-    @media (forced-colors: active) { .brand-tagline span { background: none; color: LinkText; -webkit-text-stroke: 0; } }
+    @media (forced-colors: active) { .brand-tagline { filter: none; } .brand-tagline span { background: none; color: LinkText; -webkit-text-stroke: 0; } }
   </style>
 </head>
 <body class="video-bg-page">
