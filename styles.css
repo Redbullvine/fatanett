@@ -160,13 +160,13 @@ body::before {
   top: 0; left: 0; right: 0;
   z-index: 500;
   padding: 0;
+  /* Keep the dark scrolled backing even at the top: the moving rain cannot show through the wordmark. */
+  background: #080808;
+  border-bottom: 1px solid var(--border);
   transition: background 0.4s ease, border-color 0.4s ease;
 }
 .site-header.scrolled {
-  background: rgba(5,5,5,0.93);
-  backdrop-filter: blur(20px) saturate(1.6);
-  -webkit-backdrop-filter: blur(20px) saturate(1.6);
-  border-bottom: 1px solid var(--border);
+  background: #080808;
 }
 .header-inner {
   display: flex;
