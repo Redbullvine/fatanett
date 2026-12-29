@@ -952,7 +952,7 @@ body::before {
   transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 /* Restrained polish, excluding the client's K&S mark and The Gambler. */
-.logo-tile:not([href="https://kselectric.netlify.app"]):not([href="/games/the-gambler/"]) img {
+.logo-tile:where(:not([href="https://kselectric.netlify.app"]):not([href="/games/the-gambler/"])) img {
   filter: brightness(1.07) contrast(1.06) saturate(1.05);
 }
 /* Keep Tadaah's signature hot pink brighter than the general finish. */
